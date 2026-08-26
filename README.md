@@ -18,6 +18,8 @@ A list of current projects:
 * I am on course to get my Security+ certifications this school year.
 
 
+
+
 A little bit about me:
 
 I love music and video games as of right now I couldn't say which one is my favorite but I am a fan of multiple different genres.
