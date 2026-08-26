@@ -1,16 +1,23 @@
-## Hi there 👋
+## Good Afternoon Good Evening and Goodnight 
 
-<!--
-**mrLaveanderlader/mrLaveanderlader** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is G. Lavender
 
-Here are some ideas to get you started:
+I am currently attending college as a junior at Wright State University and I am studying cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here is a quick glimpse into my portfolio/Experiences:
+
+* Associates in applied Cybersecurity from Clark State Community College
+
+* Hands on technical experience Summer of 2026
+
+
+A list of current projects:
+
+* Actively parsing through and constructing my own distro of Ubuntu Linux called the WE HATE MICROSLOP
+
+* I am on course to get my Security+ certifications this school year.
+
+
+A little bit about me:
+I love music and video games as of right now I couldn't say which one is my favorite but I am a fan of multiple different genres.
+From first person shooters like Ready Or Not and Kanye West to rougelikes such as Risk of Rain 2 while listening to Jamiroquai.
