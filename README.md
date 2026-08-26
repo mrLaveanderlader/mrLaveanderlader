@@ -19,5 +19,6 @@ A list of current projects:
 
 
 A little bit about me:
+
 I love music and video games as of right now I couldn't say which one is my favorite but I am a fan of multiple different genres.
 From first person shooters like Ready Or Not and Kanye West to rougelikes such as Risk of Rain 2 while listening to Jamiroquai.
